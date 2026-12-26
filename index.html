@@ -114,6 +114,11 @@
     padding:3px 9px;margin-left:10px;vertical-align:3px;white-space:nowrap;
   }
   .work-item p{color:var(--muted);margin-top:6px;max-width:62ch}
+  .work-item a.repo{
+    font-weight:700;font-size:.94rem;color:var(--accent);
+    display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:2px;
+  }
+  .work-item a.repo:hover{text-decoration:underline}
   .work-item .tags{font-family:"JetBrains Mono",monospace;font-size:.8rem;color:var(--muted);padding-top:7px;text-align:right;white-space:nowrap}
   @media (max-width:700px){
     .work-item{grid-template-columns:36px 1fr}
@@ -248,6 +253,18 @@
       <article class="work-item">
         <span class="num">03</span>
         <div>
+          <h3>NoUI<span class="status">extensão do JDev</span></h3>
+          <p>Launcher Android minimalista em Java puro: o JDev levado para o celular, com barra
+             de comando, histórico clicável e lista de aplicativos só em texto. Sem ícone
+             enfeitando, sem distração — digita e abre.</p>
+          <a class="repo" href="https://github.com/jacob-derek/NoUI" target="_blank" rel="noreferrer">Ver no GitHub →</a>
+        </div>
+        <span class="tags">Java · Android</span>
+      </article>
+
+      <article class="work-item">
+        <span class="num">04</span>
+        <div>
           <h3>Spectra Requiem<span class="status">publicado</span></h3>
           <p>Jogo de tiro espacial em Rust, com efeitos procedurais e um chefão de três fases.
              Um mar espacial morto, feito missão por missão até ficar jogável do começo ao fim.</p>
@@ -256,7 +273,7 @@
       </article>
 
       <article class="work-item">
-        <span class="num">04</span>
+        <span class="num">05</span>
         <div>
           <h3>FADO<span class="status">em construção</span></h3>
           <p>Minha própria linguagem de programação: sintaxe mais legível que a do C, com
